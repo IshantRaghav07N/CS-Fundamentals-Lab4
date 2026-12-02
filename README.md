@@ -14,7 +14,7 @@ This repository contains my work for CS Fundamentals Lab 4. It showcases my tech
 
 My one-page, ATS-friendly technical resume is available here:
 
-[View My Resume (PDF)](./ishant_resume_v1.pdf)
+[View My Resume (PDF)](./ishant_resume_v1_final.pdf)
 
 ## Technical Skills
 
